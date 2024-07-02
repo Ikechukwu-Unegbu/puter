@@ -27,8 +27,8 @@
   "scripts": {
     "test": "mocha ./packages/phoenix/test ./packages/phoenix/packages/contextlink/test",
     "start=gui": "nodemon --exec \"node dev-server.js\" ",
-    "start": "node run-selfhosted.js",
-    "build": "node ./build.js",
+    "start": "node init && node run-selfhosted.js",
+    "build": "node init && node ./build.js",
     "check-translations": "node tools/check-translations.js"
   },
   "workspaces": [

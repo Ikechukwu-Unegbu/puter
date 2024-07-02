@@ -13,16 +13,15 @@ license-header.txt
 dist/
 
 # VS Code IDE
-.vscode/**/*
 !.vscode/extensions.json
 !.vscode/launch.json
 !.vscode/settings.json
 !.vscode/tasks.json
 
 # Local env files
-.env
 !.env.example
 
 # this is for jetbrain IDEs
 .idea/
 /puter
+config.bat
